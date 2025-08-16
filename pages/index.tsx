@@ -185,7 +185,7 @@ export default function Home() {
         loading={isRecipeLoading}
       />
       <FeaturedShopsContainer
-        title={t("recommended")}
+        title={t("recommended23")}
         featuredProducts={recommended?.data || []}
         loading={isLoadingRecommended}
       />

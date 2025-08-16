@@ -10,7 +10,7 @@ import useLocale from "hooks/useLocale";
 
 const sortingList = [
   {
-    label: "recommended",
+    label: "recommended88",
     value: "trust_you",
   },
   {
