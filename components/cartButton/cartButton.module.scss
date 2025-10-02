@@ -16,13 +16,13 @@
       justify-content: center;
     }
     svg {
-      fill: #000;
+      fill: #fff;
       width: 24px;
       height: 24px;
     }
     .text {
       padding: 10px 20px;
-      background-color: #000;
+      background-color: var(--white);
       border-radius: 100px;
       @media (max-width: 1139px) {
         display: none;
@@ -31,7 +31,7 @@
         font-size: 15px;
         line-height: 12px;
         letter-spacing: -0.3px;
-        color: #fff;
+        color: #000;
       }
       .price {
         font-weight: 600;

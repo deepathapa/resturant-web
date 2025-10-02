@@ -26,6 +26,7 @@ export default function Footer({}: Props) {
   const { isDarkMode } = useContext(ThemeContext);
   const isMobile = useMediaQuery("(max-width:576px)");
   const { settings } = useSettings();
+  console.log("settings====>",settings)
   const isReferralActive = settings.referral_active == 1;
 
   return (

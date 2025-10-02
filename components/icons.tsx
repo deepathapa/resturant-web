@@ -4,15 +4,17 @@ import {
   BRAND_LOGO_ROUNDED,
 } from "constants/config";
 import { useSettings } from "contexts/settings/settings.context";
-
+import Image from "next/image";
+import nandubrandLogo from "../public/images/BRAND_LOGO.png"
+import cls from "./header.module.scss";
 /* eslint-disable @next/next/no-img-element */
 export const BrandLogo = () => {
   const { settings } = useSettings();
   return (
-    <img
-      src={settings?.logo || BRAND_LOGO}
-      width="129"
-      height="28"
+    <Image
+      src={nandubrandLogo}
+      width="200"
+      height="200"
       alt="Brand logo"
     />
   );
@@ -21,10 +23,11 @@ export const BrandLogo = () => {
 export const BrandLogoDark = () => {
   const { settings } = useSettings();
   return (
-    <img
-      src={settings?.dark_logo || BRAND_LOGO_DARK}
-      width="129"
-      height="28"
+    <Image
+      src={nandubrandLogo}
+      width="200"
+      height="200"
+    
       alt="Brand logo dark"
     />
   );
